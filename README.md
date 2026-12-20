@@ -1,4 +1,4 @@
-вот тут [ссылка](https://www.figma.com/design/fUHIynjYIRvVY68nz82iAj/VolkovIA_Homework_1?node-id=2-190&t=O8ALGEop7RFEmIJr-1) на дизайн в Figma для проекта. Создан от был представленным ниже промптом и потом отредактирован мной.
+вот тут [ссылка](https://www.figma.com/design/fUHIynjYIRvVY68nz82iAj/VolkovIA_Homework_1?node-id=2-190&t=O8ALGEop7RFEmIJr-1) на дизайн в Figma для проекта. Создан он был представленным ниже промптом и потом отредактирован мной.
 
 промпт:
 ```Figma AI промпт
