@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="VolkovAI_Homework_1/VolkovIA_Homework_1.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

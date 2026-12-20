@@ -1,0 +1,11 @@
+<Shell
+    x:Class="VolkovIA_Homework_1.AppShell"
+    xmlns:local="clr-namespace:VolkovIA_Homework_1"
+    Title="VolkovIA_Homework_1">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
